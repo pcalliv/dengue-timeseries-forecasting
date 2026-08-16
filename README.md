@@ -46,8 +46,8 @@ dengue-timeseries-forecasting/
 ├── data/                             # source CSVs (see Data Sources above)
 ├── 10-year-forecasts.png             # combined forecast plot of all three top models
 ├── LICENSE
-├── dengue_timeseries_forecasting.R   # full pipeline: cleaning, modeling, forecasting
-└── README.md
+├── README.md
+└── dengue_timeseries_forecasting.R   # full pipeline: cleaning, modeling, forecasting
 ```
 
 > **Note:** the script currently has hardcoded local file paths (`C:/Users/...`) for the four source CSVs. Update the `read.csv()` calls near the top of the script to point to your own local copies before running.
